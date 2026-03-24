@@ -1,0 +1,166 @@
+@import url(https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap);
+
+:root{
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    --box-shadow-hover: 0 8px 16px rgba(0, 0, 0, 0.15);
+    --primary-color: #D8C9AE;
+    --secondary-color: #575757;
+    --accent-color: #F2E9E4;
+    --text-color: #333;
+    --hover-color: #C9B99A;
+    --font-family: 'Roboto', sans-serif;
+    --income-background: #E0F7FA;
+    --expense-background: #FFEBEE;
+    --section-background: #F5F5F5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-family);
+}
+
+body {
+    background: linear-gradient(135deg, var(--accent-color) 0%, #f0e6d2 100%);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: var(--box-shadow-hover);
+    width: 400px;
+    max-width: 100%;
+}
+
+h1 {
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--secondary-color);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+input[type="text"]:focus, input[type="number"]:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(216, 201, 174, 0.1);
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: var(--hover-color);
+    box-shadow: var(--box-shadow-hover);
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.delete-btn {
+    background-color: #E57373;
+    margin-top: 10px;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.delete-btn:hover {
+    background-color: #EF5350;
+    box-shadow: var(--box-shadow-hover);
+}
+
+.inc_exp-container, .form-control, .list{
+    background-color: var(--section-background);
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+h4, label {
+    color: var(--primary-color);
+}
+
+h1,h2,h3,h4{
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.list li {
+    margin-bottom: 12px;
+    padding: 14px;
+    border-radius: 8px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    border-left: 4px solid var(--primary-color);
+    list-style-type: none;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.list li.plus{
+    background-color: var(--income-background);
+    border-left-color: #4DB8AC;
+}
+
+.list li.minus{
+    background-color: var(--expense-background);
+    border-left-color: #EF5350;
+}
+
+.list li:hover {
+    transform: translateX(4px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+}
+
+@media screen and (max-width: 768px){
+    .container{
+        width: 100%;
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 24px;
+    }
+}
